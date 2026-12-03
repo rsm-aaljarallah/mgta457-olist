@@ -1,7 +1,7 @@
 -- ============================================================
 -- MGTA 457 | Olist marketplace project
 -- File:     04_gold.sql
--- Owner:    TODO name
+-- Owner:    Abdullah Aljarallah
 -- Purpose:  Silver -> Gold. A star schema for the three dashboards:
 --             fact_orders       one row per order
 --             fact_order_items  one row per item line
@@ -28,7 +28,7 @@
 --           says the parcel was late, slow or missing. Revised with
 --           Claude, 2026-12-02: the two fact tables are merged (MERGE)
 --           instead of rebuilt.
---           Reviewed and understood by: TODO name
+--           Reviewed and understood by: Merna Saad
 -- ============================================================
 
 -- The definitions every table below shares (docs/design_doc.md,

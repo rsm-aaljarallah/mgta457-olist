@@ -1,7 +1,7 @@
 -- ============================================================
 -- MGTA 457 | Olist marketplace project
 -- File:     03_silver.sql
--- Owner:    TODO name
+-- Owner:    Abdullah Aljarallah
 -- Purpose:  Raw -> Silver. Type every column, apply the 31 rules
 --           of docs/data_quality_log.md, keep one row per key, and
 --           set aside the rows we cannot trust in one quarantine
@@ -22,7 +22,7 @@
 --           corrected (see docs/ai_usage.md).
 --           Revised with Claude, 2026-12-02: the four order tables are
 --           merged (MERGE) instead of rebuilt.
---           Reviewed and understood by: TODO name
+--           Reviewed and understood by: Merna Saad
 -- ============================================================
 
 -- The four actions, as in the class tutorials:

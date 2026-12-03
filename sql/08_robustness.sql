@@ -1,7 +1,7 @@
 -- ============================================================
 -- MGTA 457 | Olist marketplace project
 -- File:     08_robustness.sql
--- Owner:    TODO name
+-- Owner:    Abdullah Aljarallah
 -- Purpose:  Two questions a reader is likely to ask about the
 --           findings, answered from Gold. Read-only: it creates
 --           nothing, and each query lists the value we expect.
@@ -17,7 +17,7 @@
 -- AI use:   Drafted with Claude (Anthropic), 2026-11-24
 --           (see docs/ai_usage.md). Query 3 added with Claude,
 --           2026-11-26.
---           Reviewed and understood by: TODO name
+--           Reviewed and understood by: Merna Saad
 -- ============================================================
 
 -- ------------------------------------------------------------

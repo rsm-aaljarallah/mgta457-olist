@@ -1,7 +1,7 @@
 -- ============================================================
 -- MGTA 457 | Olist marketplace project
 -- File:     06_checks.sql
--- Owner:    TODO name
+-- Owner:    Abdullah Aljarallah (checks 1 to 25), Merna Saad (check 26)
 -- Purpose:  The audit step of write, audit, publish. Run after 03,
 --           04 and 05, and before anyone opens a dashboard. Builds
 --           three views:
@@ -31,7 +31,7 @@
 --           check 26, no schema drift between the six merged tables
 --           and their staging views (Merna's check, ported from her
 --           fork to the team MERGE).
---           Reviewed and understood by: TODO name
+--           Reviewed and understood by: Merna Saad (checks 1 to 25), Abdullah Aljarallah (check 26)
 -- ============================================================
 
 -- ------------------------------------------------------------

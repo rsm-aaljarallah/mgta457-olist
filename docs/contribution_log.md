@@ -10,7 +10,7 @@ MGTA 457, Olist delivery promise. Team: AJ (Abdullah Aljarallah, `rsm-aaljaralla
 | Pipeline | Metric view | sql 05 | AJ | Merna |
 | Pipeline | Dashboard views | sql 07 | AJ | Ruby |
 | Pipeline | Weekly job, failure email, alert | jobs/, sql 09 | AJ | Merna |
-| Pipeline | MERGE replay: updates, late records | sql 10 | AJ | ______________ |
+| Pipeline | MERGE replay: updates, late records | sql 10 | AJ | Merna |
 | Pipeline | Second-workspace rebuild, upsert prototype | Merna's fork | Merna | AJ |
 | Data quality | Bronze profile | sql 02 | AJ | Merna |
 | Data quality | Data quality log: grain, rules | docs/ | AJ | Merna |
@@ -28,7 +28,7 @@ MGTA 457, Olist delivery promise. Team: AJ (Abdullah Aljarallah, `rsm-aaljaralla
 | Dashboard | Demo-day fallback snapshot | tools/ | AJ | ______________ |
 | Dashboard | Tableau Public version, build guide | tableau_data/ | Merna | ______________ |
 | AI | Ask Olist Genie space, benchmarks | genie/ | AJ | Ruby |
-| AI | Review topics read by ai_classify | sql 11 | AJ | ______________ |
+| AI | Review topics read by ai_classify | sql 11 | AJ | Merna |
 | Talk | Business insight and recommendations | docs/ | Ruby | AJ, Merna |
 | Talk | Walkthrough plan, rehearsal, Q&A prep | docs/ | Merna, Ruby | AJ |
 | Talk | Presentation and live demo | deliverables/ | Team | Team |

@@ -1,7 +1,7 @@
 -- ============================================================
 -- MGTA 457 | Olist marketplace project
 -- File:     07_dashboard_views.sql
--- Owner:    TODO name
+-- Owner:    Abdullah Aljarallah
 -- Purpose:  The small views the dashboards read besides the metric
 --           view. route_list and state_view pick, rename and round
 --           columns of a Gold table (state_view also labels the state
@@ -24,7 +24,7 @@
 --           Revised with Claude, 2026-12-02: category_view (the item
 --           performance page), promise_shift (the days-later
 --           parameter) and the tooltip sentences of three tables.
---           Reviewed and understood by: TODO name
+--           Reviewed and understood by: Ruby
 -- ============================================================
 
 -- Dashboard 2, table 1: the routes to fix first. Only routes with

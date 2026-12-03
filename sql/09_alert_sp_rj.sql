@@ -1,7 +1,7 @@
 -- ============================================================
 -- MGTA 457 | Olist marketplace project
 -- File:     09_alert_sp_rj.sql
--- Owner:    TODO name
+-- Owner:    Abdullah Aljarallah
 -- Purpose:  The query behind the Databricks SQL alert "Olist: Sao
 --           Paulo > Rio de Janeiro breaks twice the national rate".
 --           It compares the route's broken-promise rate in the latest
@@ -18,7 +18,7 @@
 --           creates the alert from this file and jobs/alert_sp_rj.json.
 -- AI use:   Drafted with Claude (Anthropic), 2026-11-26
 --           (see docs/ai_usage.md).
---           Reviewed and understood by: TODO name
+--           Reviewed and understood by: Merna Saad
 -- ============================================================
 WITH latest AS (
   -- the latest purchase month in Gold

@@ -1,7 +1,7 @@
 -- ============================================================
 -- MGTA 457 | Olist marketplace project
 -- File:     11_review_topics.sql
--- Owner:    TODO name
+-- Owner:    Abdullah Aljarallah
 -- Purpose:  What each 1-2 star review complains about, read by a
 --           language model. Databricks AI Functions (ai_classify) put
 --           the title and comment of each review in one of three
@@ -21,7 +21,7 @@
 -- AI use:   Drafted with Claude (Anthropic), 2026-12-02
 --           (see docs/ai_usage.md). The labels themselves come from the
 --           model behind ai_classify, which Databricks chooses.
---           Reviewed and understood by: TODO name
+--           Reviewed and understood by: Merna Saad
 -- ============================================================
 
 -- Why a model, when 04_gold.sql already has a word list. The list is

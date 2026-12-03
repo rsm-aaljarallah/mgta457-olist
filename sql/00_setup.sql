@@ -1,14 +1,14 @@
 -- ============================================================
 -- MGTA 457 | Olist marketplace project
 -- File:     00_setup.sql
--- Owner:    TODO name
+-- Owner:    Abdullah Aljarallah
 -- Purpose:  Create the catalog, the two schemas and the volume
 --           that holds the source files exactly as downloaded.
 -- Run:      Once, before uploading the files (see README.md).
 --           Safe to run again: it creates only what is missing.
 -- AI use:   Drafted with Claude (Anthropic), 2026-11-17
 --           (see docs/ai_usage.md).
---           Reviewed and understood by: TODO name
+--           Reviewed and understood by: Merna Saad
 -- ============================================================
 
 -- One catalog for the whole project, kept apart from the class

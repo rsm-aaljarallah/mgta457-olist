@@ -1,7 +1,7 @@
 -- ============================================================
 -- MGTA 457 | Olist marketplace project
 -- File:     05_metric_view.sql
--- Owner:    TODO name
+-- Owner:    Abdullah Aljarallah
 -- Purpose:  One Unity Catalog metric view, delivery_metrics, that
 --           holds every rate a dashboard filter must recalculate. Each
 --           measure is defined once here, and Databricks recalculates
@@ -19,7 +19,7 @@
 --           deadline added, the comparison on Dashboard 2.
 --           Revised with Claude, 2026-11-26: four measures on what
 --           1-2 star reviews say, for Dashboard 1 and the Genie space.
---           Reviewed and understood by: TODO name
+--           Reviewed and understood by: Merna Saad
 -- ============================================================
 
 -- Why a metric view and not a normal view: a rate such as broken

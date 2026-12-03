@@ -1,7 +1,7 @@
 -- ============================================================
 -- MGTA 457 | Olist marketplace project
 -- File:     02_profile_bronze.sql
--- Owner:    TODO name
+-- Owner:    Abdullah Aljarallah
 -- Purpose:  Measure every data problem in olist.raw before we
 --           clean anything, following the steps from the class
 --           tutorials: inspect the tables, check each table's
@@ -17,7 +17,7 @@
 --           Revised with Claude, 2026-11-24, after an audit: one
 --           comment corrected (query 8), and the repeated-reviews
 --           query also counts the orders whose scores differ (202).
---           Reviewed and understood by: TODO name
+--           Reviewed and understood by: Merna Saad
 -- ============================================================
 
 -- ------------------------------------------------------------

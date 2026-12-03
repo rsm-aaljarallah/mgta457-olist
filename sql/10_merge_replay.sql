@@ -1,7 +1,7 @@
 -- ============================================================
 -- MGTA 457 | Olist marketplace project
 -- File:     10_merge_replay.sql
--- Owner:    TODO name
+-- Owner:    Abdullah Aljarallah
 -- Purpose:  Shows the MERGE of 03_silver.sql applying updates and
 --           late-arriving records. Olist published one extract, so
 --           this file takes the four Silver order tables back to what
@@ -22,7 +22,7 @@
 --           fails. No Gold table is touched.
 -- AI use:   Drafted with Claude (Anthropic), 2026-12-02
 --           (see docs/ai_usage.md).
---           Reviewed and understood by: TODO name
+--           Reviewed and understood by: Merna Saad
 -- ============================================================
 
 -- The order statuses before delivery are simplified: an order already

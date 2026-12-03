@@ -1,7 +1,7 @@
 -- ============================================================
 -- MGTA 457 | Olist marketplace project
 -- File:     01_load_raw.sql
--- Owner:    TODO name
+-- Owner:    Abdullah Aljarallah
 -- Purpose:  Load the 13 source files into olist.raw (Bronze),
 --           exactly as delivered: every CSV column as text, the
 --           IBGE answers as nested JSON. Nothing is fixed here.
@@ -11,7 +11,7 @@
 --           tables. Expected row counts are in 02_profile_bronze.sql.
 -- AI use:   Drafted with Claude (Anthropic), 2026-11-17
 --           (see docs/ai_usage.md).
---           Reviewed and understood by: TODO name
+--           Reviewed and understood by: Merna Saad
 -- ============================================================
 
 -- How the CSV files are read, and why:
